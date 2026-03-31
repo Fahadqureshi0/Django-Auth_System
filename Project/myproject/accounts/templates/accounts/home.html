@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Logout{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'accounts/css/style.css' %}">
+</head>
+<body>
+    <h2> User's Profile </h2>
+    <h1> Welcome {{user.username}} </h1>
+    <!-- Logout-->
+     <a href="{% url "logout" %}">Logout</a>
+    <footer>
+        <p>&copy; 2026 Logout</p>
+    </footer>
+    <script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>

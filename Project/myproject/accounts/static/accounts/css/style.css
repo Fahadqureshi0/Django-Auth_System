@@ -1,0 +1,22 @@
+h1{
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding: 50px 50px;
+    margin: 100px 100px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+a{
+    background-color: black;
+    padding: 50px 500px;
+    margin: 250px 250px;
+    color: white;
+    text-align: center;
+}
+
+h2{
+    background-color:black;
+    color: white;
+    
+}

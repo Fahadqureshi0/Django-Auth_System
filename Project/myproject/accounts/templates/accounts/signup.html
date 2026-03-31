@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Signup{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <h2> Signup Form </h2>
+    <form method = "post">
+        {% csrf_token %}
+        {{form.as_p}}
+        <button type="submit">Signup</button>
+    </form>
+    <footer>
+        <p>&copy; 2026 Signup</p>
+    </footer>
+    <script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>
